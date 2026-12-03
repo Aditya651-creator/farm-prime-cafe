@@ -1,0 +1,1178 @@
+[
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Tandoori Plain Roti",
+    "price": 10,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Tandoori Butter Roti",
+    "price": 15,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Plain Naan",
+    "price": 25,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Butter Naan",
+    "price": 30,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Stuffed Chur Chur Naan",
+    "price": 45,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Cheese Naan",
+    "price": 60,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Garlic Naan",
+    "price": 40,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Lachha Paratha",
+    "price": 35,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Indian Breads",
+    "name": "Missi Roti",
+    "price": 40,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Parathas",
+    "name": "Aloo Pyaz Paratha",
+    "price": 80,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Parathas",
+    "name": "Paneer Paratha",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Parathas",
+    "name": "Mix Paratha",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Desserts",
+    "name": "Gulab Jamun",
+    "price": 60,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Desserts",
+    "name": "Gulab Jamun with Ice Cream",
+    "price": 90,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Desserts",
+    "name": "Sizzling Brownie",
+    "price": 80,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Desserts",
+    "name": "Brownie with Ice Cream",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Ice Cream",
+    "name": "Vanilla Ice Cream",
+    "price": 50,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Ice Cream",
+    "name": "Chocolate Ice Cream",
+    "price": 60,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Ice Cream",
+    "name": "American Nuts Ice Cream",
+    "price": 80,
+    "note": ""
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Thalis",
+    "name": "Farm Prime Thali",
+    "price": 343,
+    "note": "Descriptions are recorded in the Business & Brand sheet; confirm contents and current prices."
+  },
+  {
+    "section": "The Grand Feast",
+    "category": "Thalis",
+    "name": "Student Special Thali",
+    "price": 249,
+    "note": "Descriptions are recorded in the Business & Brand sheet; confirm contents and current prices."
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Butter Paneer Masala",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Paneer Tikka Masala",
+    "price": 280,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Paneer Lababdar",
+    "price": 280,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Shahi Paneer",
+    "price": 260,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Paneer Pasanda",
+    "price": 280,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Paneer Khurchan",
+    "price": 280,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Kadai Paneer",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Naughty Paneer",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Handi Paneer",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Paneer Changezi",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Palak Paneer",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Paneer Specials",
+    "name": "Matar Paneer",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Kofta",
+    "name": "Veg Kofta",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Kofta",
+    "name": "Malai Kofta",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Kofta",
+    "name": "Kofta Shyam Savera",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Kofta",
+    "name": "Nargisi Kofta",
+    "price": 300,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Kaju Specials",
+    "name": "Kaju Curry",
+    "price": 300,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Kaju Specials",
+    "name": "Kaju Masala",
+    "price": 300,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Mix Veg",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Veg Jalfrezi",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Aloo Gobi",
+    "price": 170,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Aloo Jeera",
+    "price": 170,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Methi Matar Malai",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Kashmiri Dum Aloo",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Mushroom Masala",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Mushroom Do Pyaza",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Matar Mushroom",
+    "price": 230,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Chana Masala",
+    "price": 190,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Sev Tamatar",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Seasonal Vegetables",
+    "name": "Sev Bhaji",
+    "price": 170,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Dal",
+    "name": "Yellow Dal Tadka",
+    "price": 160,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Dal",
+    "name": "Dal Fry",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Dal",
+    "name": "Punjabi Dal Tadka",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "The Indian Kitchen",
+    "category": "Dal",
+    "name": "Dal Makhani",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Specials",
+    "name": "Chole Bhature",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Specials",
+    "name": "Pav Bhaji",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Green Salad",
+    "price": 90,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Onion Salad",
+    "price": 60,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Sirka Onion",
+    "price": 70,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Kachumber Salad",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Cottage Cheese Salad",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Fried Green Chilli",
+    "price": 60,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Roasted Papad",
+    "price": 30,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Roasted Masala Papad",
+    "price": 50,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Salads & Sides",
+    "name": "Fried Masala Papad",
+    "price": 60,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Plain Curd",
+    "price": 40,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Fruit Raita",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Boondi Raita",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Veg Raita",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Buttermilk",
+    "price": 50,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Rose Lassi",
+    "price": 80,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Raita & Beverages",
+    "name": "Pineapple Raita",
+    "price": 140,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Rice",
+    "name": "Steamed Rice",
+    "price": 90,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Rice",
+    "name": "Matar Pulao",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Rice",
+    "name": "Jeera Rice",
+    "price": 110,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Rice",
+    "name": "Veg Biryani",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Rice",
+    "name": "Hyderabadi Biryani",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "The Indian Table",
+    "category": "Indian Rice",
+    "name": "Paneer Tikka Biryani",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Noodles",
+    "name": "Veg Chowmein",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Noodles",
+    "name": "Hakka Noodles",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Noodles",
+    "name": "Chilli Garlic Noodles",
+    "price": 140,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Noodles",
+    "name": "Schezwan Noodles",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Noodles",
+    "name": "Singapore Noodles",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Noodles",
+    "name": "Manchurian Noodles",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Rice",
+    "name": "Veg Fried Rice",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Rice",
+    "name": "Garlic Fried Rice",
+    "price": 140,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Rice",
+    "name": "Mushroom Fried Rice",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Rice",
+    "name": "Paneer Fried Rice",
+    "price": 160,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Rice",
+    "name": "Schezwan Fried Rice",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "American Chopsuey",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Chinese Bhel",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Paneer 65",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Chilli Paneer – Dry / Gravy",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Veg Manchurian – Dry / Gravy",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Honey Chilli Potato",
+    "price": 160,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Chilli Potato",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Chilli Mushroom – Dry / Gravy",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Crispy Corn",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "French Fries",
+    "price": 90,
+    "note": ""
+  },
+  {
+    "section": "The Chinese Kitchen",
+    "category": "Chinese Starters",
+    "name": "Peri Peri Fries",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Momos",
+    "name": "Crispy Momos",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Momos",
+    "name": "Afghani Momos",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Momos",
+    "name": "Tandoori Momos",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Sizzlers",
+    "name": "Chinese Sizzler",
+    "price": 249,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Sizzlers",
+    "name": "Tandoori Veg Platter",
+    "price": 299,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Sizzlers",
+    "name": "Farm Prime Special Sizzler",
+    "price": 299,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Paneer Tikka",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Paneer Malai Tikka",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Amritsari Paneer Tikka",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Tandoori Soya Chaap",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Afghani Soya Chaap",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Amritsari Soya Chaap",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Hara Bhara Kebab",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Dahi Ke Kebab",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Dahi Ke Shole",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "From Steam to Flame",
+    "category": "Tandoori Starters",
+    "name": "Veg Seekh Kebab",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Pizzas",
+    "name": "Margherita Pizza",
+    "price": 150,
+    "note": "OTC is the printed spelling; confirm whether this is the intended item name."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Pizzas",
+    "name": "OTC Pizza",
+    "price": 180,
+    "note": "OTC is the printed spelling; confirm whether this is the intended item name."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Pizzas",
+    "name": "Basil Mushroom Pizza",
+    "price": 190,
+    "note": "OTC is the printed spelling; confirm whether this is the intended item name."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Pizzas",
+    "name": "Tandoori Paneer Pizza",
+    "price": 200,
+    "note": "OTC is the printed spelling; confirm whether this is the intended item name."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Pizzas",
+    "name": "Paneer Paprika Pizza",
+    "price": 220,
+    "note": "OTC is the printed spelling; confirm whether this is the intended item name."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Pizzas",
+    "name": "Farm Special Pizza",
+    "price": 250,
+    "note": "OTC is the printed spelling; confirm whether this is the intended item name."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Breads & Toasts",
+    "name": "Butter Toast",
+    "price": 70,
+    "note": "Same bread list is repeated on page 20; entered once only."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Breads & Toasts",
+    "name": "Garlic Butter Toast",
+    "price": 80,
+    "note": "Same bread list is repeated on page 20; entered once only."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Breads & Toasts",
+    "name": "Cheese Garlic Toast",
+    "price": 120,
+    "note": "Same bread list is repeated on page 20; entered once only."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Breads & Toasts",
+    "name": "Cheese Paprika Garlic Toast",
+    "price": 130,
+    "note": "Same bread list is repeated on page 20; entered once only."
+  },
+  {
+    "section": "From Our Oven",
+    "category": "Breads & Toasts",
+    "name": "Bruschetta",
+    "price": 150,
+    "note": "Same bread list is repeated on page 20; entered once only."
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Pasta",
+    "name": "Arrabbiata Pasta",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Pasta",
+    "name": "Alfredo Pasta",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Pasta",
+    "name": "Pesto Pasta",
+    "price": 270,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Pasta",
+    "name": "Rose Pasta",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Spaghetti",
+    "name": "Aglio e Olio Spaghetti",
+    "price": 180,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Spaghetti",
+    "name": "Pesto Spaghetti",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Spaghetti",
+    "name": "Alfredo Spaghetti",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Spaghetti",
+    "name": "Arrabbiata Spaghetti",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Lasagna",
+    "name": "Mexican Lasagna",
+    "price": 220,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Lasagna",
+    "name": "Mushroom Lasagna",
+    "price": 250,
+    "note": ""
+  },
+  {
+    "section": "A Taste of Italy",
+    "category": "Lasagna",
+    "name": "Spinach Lasagna",
+    "price": 200,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Veg Clear Soup",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Lemon Coriander Soup",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Hot & Sour Soup",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Manchow Soup",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Cream of Tomato",
+    "price": 130,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Cream of Mushroom Soup",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Soups",
+    "name": "Cream of Broccoli Soup",
+    "price": 160,
+    "note": ""
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Sandwiches",
+    "name": "Bombay Masala Sandwich",
+    "price": 140,
+    "note": "Confirm the printed wording 'Coated Cheese Sandwich'."
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Sandwiches",
+    "name": "Veg Cheese Grilled Sandwich",
+    "price": 99,
+    "note": "Confirm the printed wording 'Coated Cheese Sandwich'."
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Sandwiches",
+    "name": "Mexican Grilled Sandwich",
+    "price": 130,
+    "note": "Confirm the printed wording 'Coated Cheese Sandwich'."
+  },
+  {
+    "section": "Warm & Crispy",
+    "category": "Sandwiches",
+    "name": "Coated Cheese Sandwich",
+    "price": 130,
+    "note": "Confirm the printed wording 'Coated Cheese Sandwich'."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Virgin Mojito",
+    "price": 80,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Blue Lagoon",
+    "price": 80,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Blue Heaven",
+    "price": 100,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Orange Mojito",
+    "price": 80,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Virgin Piña Colada",
+    "price": 120,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Mango Colada",
+    "price": 120,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Hulk Panther",
+    "price": 150,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Mocktails",
+    "name": "Fruit Punch",
+    "price": 150,
+    "note": "Hulk Panther is partly obscured by glare; confirm exact spelling."
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Iced Tea",
+    "name": "Lemon Iced Tea",
+    "price": 70,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Iced Tea",
+    "name": "Lemon Peach Iced Tea",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Iced Tea",
+    "name": "Watermelon Iced Tea",
+    "price": 90,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Iced Tea",
+    "name": "Rose Iced Tea",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Shakes",
+    "name": "Cold Coffee",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Shakes",
+    "name": "Oreo Shake",
+    "price": 100,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Shakes",
+    "name": "Chocolate Shake",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Shakes",
+    "name": "KitKat Shake",
+    "price": 120,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Shakes",
+    "name": "Hazelnut Shake",
+    "price": 150,
+    "note": ""
+  },
+  {
+    "section": "The Refreshment Room",
+    "category": "Shakes",
+    "name": "Fruit Punch",
+    "price": 150,
+    "note": ""
+  }
+]
